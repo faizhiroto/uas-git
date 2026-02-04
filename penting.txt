@@ -1,0 +1,3 @@
+http://localhost:3000
+buka browser
+http://localhost:5000/barang
